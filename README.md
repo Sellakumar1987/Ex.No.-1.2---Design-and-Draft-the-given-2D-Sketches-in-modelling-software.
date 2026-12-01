@@ -1,4 +1,4 @@
-# Ex.No.-1.2-Design and Draft the given 2D Sketches in modelling software.
+<img width="1147" height="811" alt="image" src="https://github.com/user-attachments/assets/08ed71f8-02e0-46f7-9f5b-3ff1aa3f06d9" /># Ex.No.-1.2-Design and Draft the given 2D Sketches in modelling software.
 
 ## AIM
  To sketch the given drawing with dimensions using fusion 360 tool.
@@ -36,7 +36,9 @@
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
 
  ## OUTPUT
- 
+<img width="850" height="603" alt="image" src="https://github.com/user-attachments/assets/0a33d1a2-2710-49ae-a2d8-dae1ccdc44a6" />
+
+
  
  ## RESULT
  Thus the given sketch is drawn and drafted using fusion 360 tool.
